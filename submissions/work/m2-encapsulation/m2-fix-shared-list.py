@@ -1,7 +1,7 @@
 class Team:
     def __init__(self, name):
         self.name = name
-        self.members = []
+        self.members = []  # Fixed: create separate list for each object
 
     def add(self, person):
         self.members.append(person)

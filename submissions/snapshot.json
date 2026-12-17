@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:25:15Z",
+  "generated_at": "2026-12-17T08:30:18Z",
   "installation_id": "9dd630d4-e67a-4da6-9848-769245aae4c1",
   "integrity_flags": [],
-  "log_head_hash": "1d7aa0bb0c800a4b4b303eca3a926786c2129d5031b2ea4f78bf14b607bb2035",
-  "log_head_seq": 35,
-  "previous_commit": "c44c4d69ab893d73b6827fe0d61049b14961e6b1",
-  "previous_snapshot_hash": "fef78dd2e049cb20ad0c1c5f1362b49e5763ad77f019b129207469f7056284f8",
+  "log_head_hash": "6c4f76bf2d80874a2c345991a6a766c0d5392b3b9c07791f65e250f49892cb2e",
+  "log_head_seq": 46,
+  "previous_commit": "8fcea1aed912fa5cc66311da41f699ddd3029105",
+  "previous_snapshot_hash": "898153c4fa60bdeaa9dfa54ac6a43b4258e55fa11e3eca7a56b332b52c2f6b1a",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "6d5a78ac-2595-4fd1-9e6d-dcf6f354347e",
+  "snapshot_id": "87343d55-d9b6-4936-8cb7-0709720e3613",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -215,7 +215,7 @@
           },
           {
             "activity_id": "m2-fix-shared-list",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -242,7 +242,7 @@
           },
           {
             "activity_id": "m2-predict-class-attr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -297,7 +297,10 @@
         ],
         "activities_passed": 11,
         "activities_total": 14,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m2-encapsulation"
       },
       {
@@ -705,7 +708,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 158
+    "xp_total": 160
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
